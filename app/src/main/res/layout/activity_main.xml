@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Selected Device Address:" />
+
+        <EditText
+            android:id="@+id/edit_text_send_address"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="No device selected"
+            android:singleLine="true" />
+
+        <Button
+            android:id="@+id/select_device_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="16dp"
+            android:text="Select Bluetooth Device" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Data 1 to Send (Hex):" />
+
+        <EditText
+            android:id="@+id/edit_text_send_command"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="e.g., 05"
+            android:inputType="textCapCharacters"
+            android:maxLength="2" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Data 2 to Send (Hex):" />
+
+        <EditText
+            android:id="@+id/edit_text_send_command2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="e.g., A1"
+            android:inputType="textCapCharacters"
+            android:maxLength="2" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Data 3 to Send (Hex):" />
+
+        <EditText
+            android:id="@+id/edit_text_send_command3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="e.g., A2"
+            android:inputType="textCapCharacters"
+            android:maxLength="2" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Data 4 to Send (Hex):" />
+
+        <EditText
+            android:id="@+id/edit_text_send_command4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="e.g., A3"
+            android:inputType="textCapCharacters"
+            android:maxLength="2" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Data 5 to Send (Hex):" />
+
+        <EditText
+            android:id="@+id/edit_text_send_command5"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="e.g., A4"
+            android:inputType="textCapCharacters"
+            android:maxLength="2" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Data 6 to Send (Hex):" />
+
+        <EditText
+            android:id="@+id/edit_text_send_command6"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="e.g., A5"
+            android:inputType="textCapCharacters"
+            android:maxLength="2" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Data 7 to Send (Hex):" />
+
+        <EditText
+            android:id="@+id/edit_text_send_command7"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="e.g., A6"
+            android:inputType="textCapCharacters"
+            android:maxLength="2" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Data 8 to Send (Hex):" />
+
+        <EditText
+            android:id="@+id/edit_text_send_command8"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="e.g., A7"
+            android:inputType="textCapCharacters"
+            android:maxLength="2" />
+
+        <Button
+            android:id="@+id/send_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="24dp"
+            android:enabled="false"
+            android:text="Send Commands" />
+
+        <!-- UI elements for receiving data -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:text="Received From Address:" />
+
+        <TextView
+            android:id="@+id/text_view_received_address"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#f0f0f0"
+            android:padding="4dp"
+            android:text="N/A"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Received Message:" />
+
+        <TextView
+            android:id="@+id/text_view_received_message"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#f0f0f0"
+            android:padding="4dp"
+            android:text="N/A"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</ScrollView>

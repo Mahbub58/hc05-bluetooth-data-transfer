@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">HCO5 Project</string>
+    <string name="x_message">Enter x message</string>
+    <string name="x_negative_message">Enter x_neg message</string>
+    <string name="y_message">Enter y message</string>
+    <string name="y_negative_message">Enter y_neg message</string>
+    <string name="send_button">Set Values</string>
+    <string name="no_bluetooth_adapter_error">Your device does not support bluetooth.</string>
+    <string name="enable_bluetooth_message">Please enable bluetooth to continue.</string>
+    <string name="paired_devices_activity_title">Select Device</string>
+</resources>
